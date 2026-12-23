@@ -5,7 +5,7 @@ title: Robby Sabol — 3D Visualizations
 <div style="text-align:center; margin: 3rem auto 4rem; max-width: 66vw;">
   <div style="font-size: 3.2rem; font-weight: 700;">Robby Sabol</div>
   <div style="font-size:1.3rem; color:#444b; font-style: italic; margin-top:.4rem;">
-    3D renders, walkthroughs, and character work.
+   <!-- 3D renders, walkthroughs, and character work. --> 3D work.
   </div>
 </div>
 
